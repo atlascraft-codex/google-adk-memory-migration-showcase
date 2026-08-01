@@ -11,7 +11,7 @@ required.
 ## Publication checklist
 
 1. Publish this folder unchanged on a static host.
-2. Replace `{{SHOWCASE_URL}}` in `PR_DESCRIPTION.md`,
+2. Keep the public Pages URL synchronized across `PR_DESCRIPTION.md`,
    `YOUTUBE_DESCRIPTION.md`, `X_POST.md`, and `REDDIT_POST.md`.
 3. Keep cloud metrics synchronized with the generated
    `roundtrip-summary.json` evidence.
