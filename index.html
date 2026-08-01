@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A reproducible Google ADK to Memanto migration with correction-safe OKF and 100% recall parity."
+    />
+    <meta name="theme-color" content="#09110f" />
+    <title>Zero Amnesia — Google ADK → Memanto → OKF</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="nav shell">
+      <a class="brand" href="#top" aria-label="Zero Amnesia home">
+        <span class="brand-mark">0A</span>
+        <span>ZERO AMNESIA</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#proof">Proof</a>
+        <a href="#demo">Demo</a>
+        <a href="#corrections">Corrections</a>
+        <a href="#inspect">Inspect OKF</a>
+      </nav>
+      <span class="status"><i></i> live cloud proof verified</span>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="eyebrow">Google ADK 2.6.0 → Memanto → portable OKF</div>
+        <h1>Your agent forgot the correction. <em>Ours didn’t.</em></h1>
+        <p class="lede">
+          A real eight-session release copilot escapes Google ADK SQLite with
+          every current fact intact, every superseded value auditable, and zero
+          old truth leaking back into recall.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#demo">Watch the migration</a>
+          <a class="button secondary" href="#inspect">Open the memory</a>
+          <a
+            class="button secondary"
+            href="https://github.com/atlascraft-codex/memanto/tree/codex/google-adk-memory-migration/examples/migrations/google-adk"
+            >Inspect the source</a
+          >
+        </div>
+        <div class="route" aria-label="Migration route">
+          <div><b>01</b><span>Google ADK</span><small>real SQLite run</small></div>
+          <i>→</i>
+          <div><b>02</b><span>Typed OKF</span><small>owned markdown</small></div>
+          <i>→</i>
+          <div><b>03</b><span>Memanto</span><small>semantic recall</small></div>
+          <i>→</i>
+          <div><b>04</b><span>OKF again</span><small>leave whenever</small></div>
+        </div>
+      </section>
+
+      <section class="metrics shell" aria-label="Verified migration metrics">
+        <article><strong>8</strong><span>ADK sessions</span></article>
+        <article><strong>17</strong><span>persisted events</span></article>
+        <article><strong>13</strong><span>state updates</span></article>
+        <article><strong>10/10</strong><span>memories mapped</span></article>
+        <article><strong>9</strong><span>semantic types</span></article>
+        <article class="accent"><strong>100%</strong><span>recall parity</span></article>
+      </section>
+
+      <section class="demo shell" id="demo">
+        <div class="section-copy compact">
+          <div class="eyebrow">95-second evidence cut</div>
+          <h2>Watch the full freedom loop.</h2>
+          <p>
+            This narrated walkthrough uses the captured real-run artifacts:
+            Google ADK SQLite, correction-safe OKF, live Moorcheh recall, and a
+            second portable OKF export.
+          </p>
+        </div>
+        <div class="video-frame">
+          <video controls preload="metadata" poster="thumbnail.png">
+            <source src="memanto-google-adk-demo-final.mp4" type="video/mp4" />
+            Your browser does not support embedded MP4 video.
+          </video>
+        </div>
+      </section>
+
+      <section class="proof shell" id="proof">
+        <div class="section-copy">
+          <div class="eyebrow">Golden recall lab</div>
+          <h2>Ask both sides. Get the same truth.</h2>
+          <p>
+            Each question is answered independently from the current ADK state
+            and the mapped OKF preview. Select a question to inspect the result.
+          </p>
+          <div class="question-list" role="list" aria-label="Recall questions"></div>
+        </div>
+        <div class="recall-card" aria-live="polite">
+          <div class="recall-head">
+            <span>RECALL COMPARISON</span>
+            <span class="parity-pill">PARITY 1.00</span>
+          </div>
+          <p class="query"></p>
+          <div class="answers">
+            <article>
+              <header><i class="source-dot"></i> Source · Google ADK</header>
+              <p class="source-answer"></p>
+              <footer>match <b>100%</b></footer>
+            </article>
+            <article>
+              <header><i class="okf-dot"></i> Portable · OKF</header>
+              <p class="okf-answer"></p>
+              <footer>match <b>100%</b></footer>
+            </article>
+          </div>
+          <div class="verdict"><span>✓</span> Same current truth. Zero amnesia.</div>
+        </div>
+      </section>
+
+      <section class="corrections shell" id="corrections">
+        <div class="section-copy compact">
+          <div class="eyebrow">The dangerous edge case</div>
+          <h2>History preserved. Old truth quarantined.</h2>
+          <p>
+            Most migrations flatten an event log and accidentally reactivate
+            obsolete values. This adapter separates current memory from the
+            audit archive before Memanto sees it.
+          </p>
+        </div>
+        <div class="timeline-tabs" role="tablist" aria-label="Correction timelines"></div>
+        <div class="timeline-panel" aria-live="polite"></div>
+      </section>
+
+      <section class="inspect shell" id="inspect">
+        <div class="section-copy compact">
+          <div class="eyebrow">Human-readable by design</div>
+          <h2>No proprietary blob. Just your memory.</h2>
+          <p>
+            The active value is ordinary Markdown with explicit provenance.
+            Git can diff it, a human can review it, and another OKF-compatible
+            tool can ingest it.
+          </p>
+        </div>
+        <div class="file-window">
+          <header>
+            <span class="traffic"><i></i><i></i><i></i></span>
+            <span class="file-path">memories/decision/adk-app-decision-feature-flag-cache-ttl.md</span>
+            <button class="copy" type="button" aria-label="Copy OKF example">Copy</button>
+          </header>
+          <pre><code id="okf-code"></code></pre>
+        </div>
+      </section>
+
+      <section class="integrity shell">
+        <article>
+          <span>READ-ONLY SOURCE</span>
+          <h3>The adapter cannot mutate ADK.</h3>
+          <p>SQLite opens in read-only mode and the expected schema is validated before capture.</p>
+        </article>
+        <article>
+          <span>FAIL-CLOSED ARTIFACTS</span>
+          <h3>Every byte is accounted for.</h3>
+          <p>SHA-256 inventory, replay checks, path containment, and duplicate-entry rejection.</p>
+        </article>
+        <article>
+          <span>HONEST MEASUREMENT</span>
+          <h3>No synthetic savings claims.</h3>
+          <p>ADK stores no billing baseline, so the report says exactly that instead of inventing one.</p>
+        </article>
+      </section>
+
+      <section class="reproduce shell">
+        <div>
+          <div class="eyebrow">One command · under 15 minutes</div>
+          <h2>Don’t trust the page. Reproduce it.</h2>
+        </div>
+        <div class="command">
+          <code>uv run --group dev --with google-adk==2.6.0 python examples/migrations/google-adk/run_demo.py --force</code>
+          <button type="button" class="copy-command">Copy command</button>
+        </div>
+        <p class="disclosure">
+          Full evidence is complete: real ADK run, 8/8 source recall, 8/8
+          mapped recall, 10/10 live cloud imports with 0 failures, 8/8 cloud
+          recall, and a 10-memory Memanto-to-OKF reexport.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer shell">
+      <span>Built for the Memanto Great Memory Migration</span>
+      <span>Evidence captured 2026-08-01 · no LLM used in migration</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
