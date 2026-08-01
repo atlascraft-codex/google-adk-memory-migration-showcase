@@ -75,6 +75,7 @@ h1 em { display: block; color: var(--amber); font-style: normal; }
 .proof, .inspect { display: grid; grid-template-columns: .78fr 1.22fr; gap: 72px; padding: 130px 0; align-items: start; }
 .section-copy h2, .reproduce h2 { font-size: clamp(36px, 5vw, 62px); line-height: 1.02; letter-spacing: -.045em; margin: 18px 0 22px; }
 .section-copy > p { color: var(--muted); font-size: 17px; max-width: 560px; }
+.checksum { overflow-wrap: anywhere; color: var(--cyan); font: 13px/1.5 ui-monospace, monospace; }
 .question-list { display: grid; gap: 7px; margin-top: 30px; }
 .question-list button, .timeline-tabs button {
   border: 1px solid var(--line); color: var(--muted); background: transparent;
